@@ -13,10 +13,6 @@
     A simple, pure client-side tool to encrypt files into <code>.f2s.txt</code> with a passphrase
     <br />
   </p>
-
-  [![Apache License][license-shield]][license-url]
-  [![Open Tool][tool-shield]][tool-url]
-
 </div>
 
 
